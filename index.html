@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Ветеринарная клиника «Друг»</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Подключение CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">Ветклиника «Друг»</h1>
+            <nav class="nav">
+                <a href="#services">Услуги</a>
+                <a href="#doctors">Врачи</a>
+                <a href="#appointment">Запись</a>
+                <a href="#tips">Советы</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Главный экран -->
+    <section class="hero">
+        <div class="container">
+            <h2>Забота о здоровье ваших питомцев</h2>
+            <p>Профессиональная ветеринарная помощь кошкам и собакам</p>
+            <button onclick="scrollToForm()">Записаться на приём</button>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services" class="section">
+        <div class="container">
+            <h2>Наши услуги</h2>
+            <div class="cards">
+                <div class="card">Терапия</div>
+                <div class="card">Вакцинация</div>
+                <div class="card">Хирургия</div>
+                <div class="card">Диагностика</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Врачи -->
+    <section id="doctors" class="section light">
+        <div class="container">
+            <h2>Наши врачи</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Иванова А.А.</h3>
+                    <p>Ветеринар-терапевт</p>
+                </div>
+                <div class="card">
+                    <h3>Петров И.С.</h3>
+                    <p>Ветеринар-хирург</p>
+                </div>
+                <div class="card">
+                    <h3>Смирнова О.В.</h3>
+                    <p>Ветеринар-диагност</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Запись на приём -->
+    <section id="appointment" class="section">
+        <div class="container">
+            <h2>Запись на приём</h2>
+            <form id="appointmentForm">
+                <input type="text" placeholder="Ваше имя" required>
+                <input type="tel" placeholder="Телефон" required>
+                <input type="text" placeholder="Кличка питомца">
+                <button type="submit">Отправить</button>
+            </form>
+            <p id="formMessage"></p>
+        </div>
+    </section>
+
+    <!-- Советы -->
+    <section id="tips" class="section light">
+        <div class="container">
+            <h2>Советы по уходу</h2>
+            <ul>
+                <li>Регулярно посещайте ветеринара</li>
+                <li>Следите за питанием питомца</li>
+                <li>Не забывайте о вакцинации</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contacts" class="section">
+        <div class="container">
+            <h2>Контакты</h2>
+            <p>📍 г. Ваш город, ул. Примерная, 10</p>
+            <p>📞 +7 (900) 123-45-67</p>
+            <p>⏰ Пн–Вс: 9:00 – 20:00</p>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Ветеринарная клиника «Друг»</p>
+        </div>
+    </footer>
+
+    <!-- Подключение JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
